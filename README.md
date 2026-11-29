@@ -212,5 +212,7 @@ Claude Code for VS Code+cc-switch+deepseek v4配置
 * https://www.deepseek.com/harness/
 * 注意, dsh的插件和其他ai agent的插件或skill文件不兼容, 需要自己找dsh-开头的移植插件(dsh的插件包含了skill功能, 但需要有人去移植), 例如@dhicoc/dsh-reverse-skill, 然后在桌面版左上角新会话按钮的下方+插件按钮, 进去然后+添加插件, 进行安装
 
-## Kimi Code, require plan, not recommended
+## Kimi Code Desktop, require plan, not recommended
 * https://www.kimi.com/code
+* https://platform.kimi.com/docs/hosted-agents/quickstart
+* https://www.kimi.com/code/docs/kimi-code-desktop/getting-started.html
