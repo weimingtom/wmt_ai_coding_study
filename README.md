@@ -207,3 +207,10 @@ Claude Code for VS Code+cc-switch+deepseek v4配置
 * 如果你想用外国的AI, 除了中转站(转发)和Copilot, 可能这是最好的选择, 因为Cursor支持alipay支付
 * 当然cursor比较贵, 而且不是最好的, 但能用已经很好了, 我认为至少比中转站(转发)和Copilot好用很多, 中转站容易断开, Copilot很难支付
 * 补注：**只能用composer和grok，其他大部分模型都有地区限制，不能用**
+
+## DSH, DeepSeek Harness
+* https://www.deepseek.com/harness/
+* 注意, dsh的插件和其他ai agent的插件或skill文件不兼容, 需要自己找dsh-开头的移植插件(dsh的插件包含了skill功能, 但需要有人去移植), 例如@dhicoc/dsh-reverse-skill, 然后在桌面版左上角新会话按钮的下方+插件按钮, 进去然后+添加插件, 进行安装
+
+## Kimi Code, require plan, not recommended
+* https://www.kimi.com/code
